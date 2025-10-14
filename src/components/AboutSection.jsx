@@ -51,10 +51,10 @@ function AboutSection() {
           data-aos-duration="500"
           data-aos-delay="150"
           data-aos-easing="ease-in"
-          className="backdrop-filter backdrop-blur-lg mx-3 rounded-3xl bg-[#add8e620]"
+          className="backdrop-filter backdrop-blur-lg mx-3 rounded-3xl bg-[#add8e64e]"
         >
           <Image
-            src="/images/hero3.png"
+            src="/images/hero.png"
             alt="hero"
             width={350}
             height={200}
